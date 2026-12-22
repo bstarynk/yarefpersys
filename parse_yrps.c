@@ -2,6 +2,9 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 /***
+ * (C) copyright © Basile Starynkevitch 2026
+ * by Basile STARYNKEVITCH, 92340 Bourg-la-Reine, France
+ *  <basile@starynkevitch.net> 
  * License:
  *    This program is free software: you can redistribute it and/or modify
  *    it under the terms of the GNU General Public License as published by

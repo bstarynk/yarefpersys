@@ -1,4 +1,5 @@
 // should be generated YaRefPerSys/_pseudo_yrps.c
+///  copyright Basile Starynkevitch 2026 - GPL license
 #include "yrps.h"
 #ifndef YRPS_THIS_MODULE
 #error YRPS_THIS_MODULE should be in the compilation command
